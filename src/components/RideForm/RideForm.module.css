@@ -1,0 +1,60 @@
+.input {
+  background-color: light-dark(
+    var(--mantine-color-gray-0),
+    var(--mantine-color-dark-6)
+  );
+  border: rem(1px) solid #b1c1d2;
+}
+
+.locationButton {
+  border: rem(1px) solid light-dark(var(--mantine-color-gray-2), #b1c1d2);
+  border-radius: 16px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  color: light-dark(var(--mantine-color-black), var(--mantine-color-dark-0));
+}
+
+.flexColumn {
+  display: flex;
+  flex-direction: column;
+  color: #c9c9c9;
+  gap: 1rem;
+  padding-right: 15px;
+}
+
+.groupLocation,
+.groupSample {
+  display: flex;
+  justify-content: start;
+  gap: 10px;
+}
+.location,
+.sample {
+  color: #c9c9c9;
+  font-weight: 300;
+  font-size: 12px;
+  background-color: light-dark(
+    var(--mantine-color-gray-0),
+    var(--mantine-color-dark-8)
+  );
+  padding: 6px 10px;
+  border-radius: 50px;
+}
+
+.fullWidthButton {
+  width: 100%;
+}
+.radioLabel {
+  color: light-dark(var(--mantine-color-black), var(--mantine-color-dark-0));
+}
+.paymentMethod {
+  color: light-dark(var(--mantine-color-black), var(--mantine-color-dark-0));
+}
+.price {
+  color: light-dark(var(--mantine-color-black), var(--mantine-color-dark-0));
+  display: flex;
+  width: 13rem;
+}

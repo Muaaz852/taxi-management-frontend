@@ -1,0 +1,26 @@
+.tableHead {
+  @apply border-b border-[#404040] w-[100%];
+}
+.tableTh {
+  @apply border-r border-[#404040] w-[50%] text-[16px];
+}
+.tableRow {
+  @apply grid grid-cols-5;
+}
+.tableColOne {
+  @apply col-span-2 text-[.9rem] font-semibold;
+}
+.tableColTwo {
+  @apply col-span-3 text-[.9rem];
+}
+
+.groupRowTableData {
+  @apply flex flex-col gap-2 pt-3;
+}
+
+.listItem {
+  @apply text-sm font-thin list-disc;
+}
+.listItemCard {
+  @apply text-sm font-thin list-disc text-[#00CE52];
+}

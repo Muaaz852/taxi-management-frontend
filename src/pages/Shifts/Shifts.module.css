@@ -1,0 +1,21 @@
+.sticky-id-state-columns .mrt-column.id,
+.sticky-id-state-columns .mrt-column.state {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background-color: white;
+}
+
+.sticky-id-state-columns .mrt-column.id {
+  width: 150px;
+  /* Adjust width as per your requirement */
+}
+
+.sticky-id-state-columns .mrt-column.state {
+  width: 150px;
+  /* Adjust width as per your requirement */
+}
+
+.sticky-id-state-columns .mrt-table-container {
+  overflow-x: auto;
+}
